@@ -77,6 +77,8 @@ Sometimes, you might get errors while committing your code in your development p
 
 In the project root, you will find `.env.example` file. Rename this file to `.env`. You have to *uncomment and change* the `DJANGO_SECRET_KEY` line in order to run Django. Also, check database and internalization settings and change them to your needs as well.
 
+TODO: add database setup
+
 ***
 
 At this point, you are ready to start development. Well done!
