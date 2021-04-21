@@ -16,3 +16,7 @@ Django is a batteries-included backend framework. While it comes with a good sta
  - This template exposes a custom `CoreUser` model for you to add fields to. Creating a custom user is best done in the beginning of development, or else you will have a lot of database migration problems.
  - This template assumes you will use PostgreSQL as your database and comes with its configurations. If you use another, don't worry, you can edit your `.env` file to use another database driver quite easily.
  - This template thinks about you editor too and comes with VSCode settings and [editorconfig](https://editorconfig.org/).
+
+# Should I, though?
+
+At this point, I can tell that SOS Django Template project is a MVP. You can test it out in your own environment and build projects with it. Stability will be achieved by you providing feedback to project.
