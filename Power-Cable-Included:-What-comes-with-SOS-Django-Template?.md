@@ -21,3 +21,54 @@ SOS Django Template comes with production dependencies shown below:
  - [Celery](https://docs.celeryproject.org/en/stable/): Celery is a asynchronous task queue tool with task scheduling support.
  - [Environs](https://github.com/sloria/environs): Environs is a `.env` utility to define and use environment variables to run the application.
  - [Django Extensions](https://django-extensions.readthedocs.io/en/stable/): Django Extensions is a mix of utilities including custom commands, fields, admin extensions etc.
+
+***
+
+# Notes on Some Dependencies
+
+## Pytest PUDB
+
+In order to use `pytest-pudb`, you need to pass `--pudb` flag to your pytest command.
+
+## Pre-Commit
+
+You need to do `pre-commit install` while you set up SOS Django Template. However, pre-commit is optional, so you won't have to do that.
+
+### Pre-Commit failed. It fails each time I do commit.
+
+That's because, in SOS Django Template, pre-commit is configured to use black and isort, which formats your source files. The solution is to add the same files and do a commit again:
+
+```bash
+git add foo/models.py
+git commit
+
+# fails
+
+git add foo/models.py  # do again
+git commit  # do again
+```
+
+### I've done the solution above, but git refuses to commit again.
+
+If that's the case, you've probably added a new dependency and isort configured itself and refuses to commit without its configuration file added again. If you do a `git status`, you should see a new changed file named `.isort.cfg`. So add it and commit again.
+
+```bash
+git add foo/models.py
+git commit
+
+# fails
+
+git add foo/models.py
+git commit
+
+# fails again
+
+git add foo/models.py .isort.cfg
+git commit
+
+# runs successfully
+```
+
+## Celery
+
+Celery is adde but not configured, so whenever you run `python3 manage.py runserver` or `pytest` you will see a warning to configure it. It is not configured in SOS Django Template because it highly depends on your project. You can see its settings line [here](https://github.com/erayerdin/sos-django-template/blob/master/project/settings/base.py#L17-L21) and you can read [this wonderful article](https://realpython.com/asynchronous-tasks-with-django-and-celery/) to see how you can configure it.
