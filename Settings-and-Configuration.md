@@ -40,6 +40,10 @@ SOS Django Template already has predefined variables for you to setup, these can
 | `DJANGO_DB_PASSWORD` | `""` | `""` | Database password. |
 | `DJANGO_DB_HOST` | `"127.0.0.1"` | `"127.0.0.1"` | Database host. |
 | `DJANGO_DB_PORT` | `5432` | `5432` | Database port. |
+| `DJANGO_LANGUAGE_CODE` | `"en-us"` | `"en-us"` | Default language code. |
+| `DJANGO_TIME_ZONE` | `"UTC"` | `"UTC"` | Default time zone. |
+| `DJANGO_USE_I18N` | `true` | `True` | Whether to use internalization module of Django. |
+| `DJANGO_USE_L10N` | `true` | `True` | Whether to use localization module of Django. |
+| `DJANGO_USE_TZ` | `true` | `True` | Whether to use timezones while storing datetimes in database. |
 
-TODO: add internalization settings
 TODO: Add correlated settings.
