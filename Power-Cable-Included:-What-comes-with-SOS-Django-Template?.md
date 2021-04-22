@@ -71,4 +71,4 @@ git commit
 
 ## Celery
 
-Celery is adde but not configured, so whenever you run `python3 manage.py runserver` or `pytest` you will see a warning to configure it. It is not configured in SOS Django Template because it highly depends on your project. You can see its settings line [here](https://github.com/erayerdin/sos-django-template/blob/master/project/settings/base.py#L17-L21) and you can read [this wonderful article](https://realpython.com/asynchronous-tasks-with-django-and-celery/) to see how you can configure it.
+Celery is added but not configured, so whenever you run `python3 manage.py runserver` or `pytest` you will see a warning to configure it. It is not configured in SOS Django Template because it highly depends on your project. You can see its settings line [here](https://github.com/erayerdin/sos-django-template/blob/master/project/settings/base.py#L17-L21) and you can read [this wonderful article](https://realpython.com/asynchronous-tasks-with-django-and-celery/) to see how you can configure it.
