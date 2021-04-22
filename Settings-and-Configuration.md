@@ -7,7 +7,7 @@ SOS Django Template, hence its name (Separation of Settings), separates developm
 - **`project.settings.development` module** only contains settings for development environment.
 - **`project.settings.production` module** only contains settings for production environment.
 
-These modules import each other in a hierarchy shown as below:
+These modules import all from parents (e.g. `from .base import *`) in a hierarchy shown as below:
 
 ```
 defaults
@@ -52,7 +52,7 @@ Since you don't push your `.env` file to the repository, while setting up produc
 
 If you'd like your settings to be present in development environment, you can edit `project.settings.development` module, and for the production-specific settings, you can use `projects.settings.production` module. If you want your settings to be present in *both* environment, you can edit `projects.settings.base` module.
 
-While installing and configuring a 3rd-party app, you usually install it first and add it into `INSTALLED_APPS` variable. While this is a way to do that, (i) it is better to leave `project.settings.default` as is and (ii) add settings into its own section. Some apps already have been defined in one of those settings module. For example, see [base](https://github.com/erayerdin/sos-django-template/blob/943749530a4db6f4da258eec823ebdeb01000c81/project/settings/base.py) module. It has a specific section for Django Rest Framework:
+While installing and configuring a 3rd-party app, you usually install it first and add it into `INSTALLED_APPS` variable. While this is a way to do that, (i) it is better to leave `project.settings.default` as is and (ii) add settings into its own section. Some apps already have been defined in one of those settings module in SOS Django Template. For example, see [base](https://github.com/erayerdin/sos-django-template/blob/943749530a4db6f4da258eec823ebdeb01000c81/project/settings/base.py) module. It has a specific section for Django Rest Framework:
 
 ```python
 # Rest Framework
