@@ -20,6 +20,12 @@ This template is built under the environment below, so you better have same or s
 
 `ubuntu20.requirements.bash` script contains all the dependencies for system and installs it for you. If you have another system on your hand, you can check it out and install those manually and provide a pull request to this project if you'd like to. For more information, see our Contribution Guide (TODO).
 
+To install system dependencies, run:
+
+```bash
+bash ubuntu20.requirements.txt
+```
+
 ## Setting Up Project
 
 This is usually how you create a Django project:
@@ -76,8 +82,6 @@ Sometimes, you might get errors while committing your code in your development p
 ### `.env` file
 
 In the project root, you will find `.env.example` file. Rename this file to `.env`. You have to *uncomment and change* the `DJANGO_SECRET_KEY` line in order to run Django. Also, check database and internalization settings and change them to your needs as well.
-
-TODO: add database setup
 
 ***
 
