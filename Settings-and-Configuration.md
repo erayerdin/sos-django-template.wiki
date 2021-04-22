@@ -45,3 +45,33 @@ SOS Django Template already has predefined variables for you to setup, these can
 | `DJANGO_USE_I18N` | `USE_I18N` | `true` | `True` | Whether to use internalization module of Django. |
 | `DJANGO_USE_L10N` | `USE_L10N` | `true` | `True` | Whether to use localization module of Django. |
 | `DJANGO_USE_TZ` | `USE_TZ` | `true` | `True` | Whether to use timezones while storing datetimes in database. |
+
+Since you don't push your `.env` file to the repository, while setting up production server, you can just copy your `.env` file to production server and make some adjustments.
+
+# Settings Conventions
+
+If you'd like your settings to be present in development environment, you can edit `project.settings.development` module, and for the production-specific settings, you can use `projects.settings.production` module. If you want your settings to be present in *both* environment, you can edit `projects.settings.base` module.
+
+While installing and configuring a 3rd-party app, you usually install it first and add it into `INSTALLED_APPS` variable. While this is a way to do that, (i) it is better to leave `project.settings.default` as is and (ii) add settings into its own section. Some apps already have been defined in one of those settings module. For example, see [base](https://github.com/erayerdin/sos-django-template/blob/943749530a4db6f4da258eec823ebdeb01000c81/project/settings/base.py) module. It has a specific section for Django Rest Framework:
+
+```python
+# Rest Framework
+INSTALLED_APPS.append("rest_framework")
+```
+
+As you can see, instead of changing `project.settings.defaults`, I directly `append` to `INSTALLED_APPS` array inside of it in `project.settings.base` module. If I want further customization for Django Rest Framework, it would be better to add it under its section.
+
+```python
+# Rest Framework
+INSTALLED_APPS.append("rest_framework")
+REST_FRAMEWORK = {
+    'DEFAULT_RENDERER_CLASSES': [
+        'rest_framework.renderers.JSONRenderer',
+    ],
+    'DEFAULT_PARSER_CLASSES': [
+        'rest_framework.parsers.JSONParser',
+    ]
+}
+```
+
+So each time you install an app, it is better to create its own section whether in `base`, `development` and/or `production` module and add it in there.
