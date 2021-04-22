@@ -10,7 +10,7 @@ In order to use SOS Django Template, you must have the dependencies below satisf
  >
  > Django 3.2 and 2.2 is LTS at the moment of writing this documentation. Major version changes in Django means 3rd party package developers to migrate to that as well. We believe 2.2 is supported very well in terms of 3rd party packages at this point. So, Django 3 is not an aim for this template for now.
 
-This template is built under the environment below, so you better have same or similar environment in order to not fail on installing or development phase:
+This template is built under the environment below, so you better have same or similar environment in order to not fail on installing or in development phase:
 
  - **Ubuntu 20.04**: I personally use Ubuntu server to deploy my applications so Ubuntu is my choice.
 
@@ -28,15 +28,15 @@ bash ubuntu20.requirements.txt
 
 ## Setting Up Project
 
-This is usually how you create a Django project:
+This is usually how you create a plain Django project:
 
 ```bash
 django-admin startproject PROJECT_NAME
 ```
 
-This command also has a `--template` flag that can be used to get a template online, which is a ZIP file.
+This command also has an underutilized `--template` flag that can be used to get a template online, which should be a ZIP file. Then it extracts it to defined location, which is your project's name.
 
-You can create a SOS Django Template project by doing:
+So you can create a SOS Django Template project by doing:
 
 ```bash
 django-admin startproject PROJECT_NAME --template https://github.com/erayerdin/sos-django-template/archive/master.zip
@@ -77,11 +77,11 @@ It is optional but a good practice to use pre-commit. To install it, do:
 pre-commit install
 ```
 
-Sometimes, you might get errors while committing your code in your development phase. The case is usually your imports are not sorted and your code is not formatted. The thing is, `black` and `isort` automatically does it for you. So if you have error on pre-commit, do `git add WHATEVER` and `git commit` again to stage and commit formatted files again.
-
 ### `.env` file
 
 In the project root, you will find `.env.example` file. Rename this file to `.env`. You have to *uncomment and change* the `DJANGO_SECRET_KEY` line in order to run Django. Also, check database and internalization settings and change them to your needs as well.
+
+Remember to set up your PostgreSQL database as well to not get an error while running Django.
 
 ### Minor Stuff
 
