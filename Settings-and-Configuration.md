@@ -30,20 +30,18 @@ SOS Django Template also has `.env.example` file and you need to rename it to `.
 
 SOS Django Template already has predefined variables for you to setup, these can be seen in the table below:
 
-| Variable Name | Default in File | Default if not defined | Description |
-|---|---|---|---|
-| `DJANGO_SECRET_KEY` | - | ERROR | Secret key to encrypt data in database. |
-| `DJANGO_DEBUG` | `true` | `True` | Whether to run Django in debug mode or not. |
-| `DJANGO_DB_ENGINE` | `"django.db.backends.postgresql"` | `"django.db.backends.sqlite3"` | Which database engine to use. |
-| `DJANGO_DB_NAME` | `"project"` | `os.path.join(BASE_DIR, "db.sqlite3")` | Database name. |
-| `DJANGO_DB_USER` | `"postgres"` | `"postgres"` | Database username. |
-| `DJANGO_DB_PASSWORD` | `""` | `""` | Database password. |
-| `DJANGO_DB_HOST` | `"127.0.0.1"` | `"127.0.0.1"` | Database host. |
-| `DJANGO_DB_PORT` | `5432` | `5432` | Database port. |
-| `DJANGO_LANGUAGE_CODE` | `"en-us"` | `"en-us"` | Default language code. |
-| `DJANGO_TIME_ZONE` | `"UTC"` | `"UTC"` | Default time zone. |
-| `DJANGO_USE_I18N` | `true` | `True` | Whether to use internalization module of Django. |
-| `DJANGO_USE_L10N` | `true` | `True` | Whether to use localization module of Django. |
-| `DJANGO_USE_TZ` | `true` | `True` | Whether to use timezones while storing datetimes in database. |
-
-TODO: Add correlated settings.
+| Variable Name | Related Django Settings Variable | Default in File | Default if not defined | Description |
+|---|---|---|---|---|
+| `DJANGO_SECRET_KEY` | `SECRET_KEY` | - | ERROR | Secret key to encrypt data in database. |
+| `DJANGO_DEBUG` | `DEBUG` | `true` | `True` | Whether to run Django in debug mode or not. |
+| `DJANGO_DB_ENGINE` | `DATABASES["default"]["ENGINE"]` | `"django.db.backends.postgresql"` | `"django.db.backends.sqlite3"` | Which database engine to use. |
+| `DJANGO_DB_NAME` | `DATABASES["default"]["NAME"]` | `"project"` | `os.path.join(BASE_DIR, "db.sqlite3")` | Database name. |
+| `DJANGO_DB_USER` | `DATABASES["default"]["USER"]` | `"postgres"` | `"postgres"` | Database username. |
+| `DJANGO_DB_PASSWORD` | `DATABASES["default"]["PASSWORD"]` | `""` | `""` | Database password. |
+| `DJANGO_DB_HOST` | `DATABASES["default"]["HOST"]` | `"127.0.0.1"` | `"127.0.0.1"` | Database host. |
+| `DJANGO_DB_PORT` | `DATABASES["default"]["PORT"]` | `5432` | `5432` | Database port. |
+| `DJANGO_LANGUAGE_CODE` | `LANGUAGE_CODE` | `"en-us"` | `"en-us"` | Default language code. |
+| `DJANGO_TIME_ZONE` | `TIME_ZONE` | `"UTC"` | `"UTC"` | Default time zone. |
+| `DJANGO_USE_I18N` | `USE_I18N` | `true` | `True` | Whether to use internalization module of Django. |
+| `DJANGO_USE_L10N` | `USE_L10N` | `true` | `True` | Whether to use localization module of Django. |
+| `DJANGO_USE_TZ` | `USE_TZ` | `true` | `True` | Whether to use timezones while storing datetimes in database. |
