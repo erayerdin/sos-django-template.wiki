@@ -10,3 +10,4 @@
 3. [Power Cable Included: What comes with SOS Django Template?](https://github.com/erayerdin/sos-django-template/wiki/Power-Cable-Included:-What-comes-with-SOS-Django-Template%3F)
 4. [Settings and Configuration](https://github.com/erayerdin/sos-django-template/wiki/Settings-and-Configuration)
 5. [Core App](https://github.com/erayerdin/sos-django-template/wiki/Core-App)
+6. [Testing: Fixtures and Factories](https://github.com/erayerdin/sos-django-template/wiki/Testing:-Fixtures-and-Factories)
