@@ -45,6 +45,8 @@ SOS Django Template already has predefined variables for you to setup, these can
 | `DJANGO_USE_I18N` | `USE_I18N` | `true` | `True` | Whether to use internalization module of Django. |
 | `DJANGO_USE_L10N` | `USE_L10N` | `true` | `True` | Whether to use localization module of Django. |
 | `DJANGO_USE_TZ` | `USE_TZ` | `true` | `True` | Whether to use timezones while storing datetimes in database. |
+| `DJANGO_STATIC_URL` | `STATIC_URL` | `"/static/"` | `"/static/"` | URL to serve static files. |
+| `DJANGO_STATIC_ROOT` | `STATIC_ROOT` | - | `django` dir under temporary directory in your system in development environment | Where to collect all static files. |
 
 Since you don't push your `.env` file to the repository, while setting up production server, you can just copy your `.env` file to production server and make some adjustments.
 
