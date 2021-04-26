@@ -23,7 +23,7 @@ This template is built under the environment below, so you better have same or s
 To install system dependencies, run:
 
 ```bash
-bash ubuntu20.requirements.txt
+bash ubuntu20.requirements.bash
 ```
 
 ## Setting Up Project
