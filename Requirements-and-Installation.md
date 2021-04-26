@@ -16,16 +16,6 @@ This template is built under the environment below, so you better have same or s
 
 # Installation
 
-## System Dependencies
-
-`ubuntu20.requirements.bash` script contains all the dependencies for system and installs it for you. If you have another system on your hand, you can check it out and install those manually and provide a pull request to this project if you'd like to. For more information, see our Contribution Guide (TODO).
-
-To install system dependencies, run:
-
-```bash
-bash ubuntu20.requirements.bash
-```
-
 ## Setting Up Project
 
 This is usually how you create a plain Django project:
@@ -58,6 +48,20 @@ Change `<VERSION_NAME>` with the version you'd like to have. You can check out [
 bash ubuntu20.requirements.bash
 ```
 
+## Changing Project Information
+
+You should update `pyproject.toml` and `LICENSE.txt` files to your needs. Also, you must create `.env` file (renaming `.env.example` is the easiest way).
+
+```bash
+xdg-open pyproject.toml  # edit pyproject.toml file
+xdg-open LICENSE.txt  # edit license info
+
+mv .env.example .env  # rename .env.example to .env
+xdg-open .env  # edit .env, put your db info etc.
+```
+
+Remember to change `DJANGO_SECRET_KEY` variable in `.env` file else it won't work.
+
 ## Installing Project Dependencies
 
 Inside project root, do:
@@ -84,17 +88,6 @@ It is optional but a good practice to use pre-commit. To install it, do:
 ```
 pre-commit install
 ```
-
-### `.env` file
-
-In the project root, you will find `.env.example` file. Rename this file to `.env`. You have to *uncomment and change* the `DJANGO_SECRET_KEY` line in order to run Django. Also, check database and internalization settings and change them to your needs as well.
-
-Remember to set up your PostgreSQL database as well to not get an error while running Django.
-
-### Minor Stuff
-
- - You might want to change some parts of `pyproject.toml` file such as project name, version and license.
- - You might want to change or remove `LICENSE.txt`.
 
 ***
 
