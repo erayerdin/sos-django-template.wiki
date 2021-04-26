@@ -50,9 +50,17 @@ django-admin startproject yourProjectName --template https://github.com/erayerdi
 
 Change `<VERSION_NAME>` with the version you'd like to have. You can check out [Releases](https://github.com/erayerdin/sos-django-template/releases) page to see the versions you can install.
 
+## Installing System Dependencies
+
+`cd` into project root and do:
+
+```bash
+bash ubuntu20.requirements.bash
+```
+
 ## Installing Project Dependencies
 
-`cd` into the project's directory and do:
+Inside project root, do:
 
 ```bash
 poetry shell  # creates a new poetry environment
