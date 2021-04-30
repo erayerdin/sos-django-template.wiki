@@ -40,10 +40,13 @@ You need to do `pre-commit install` while you set up SOS Django Template. Howeve
 That's because, in SOS Django Template, pre-commit is configured to use black and isort, which formats your source files. The solution is to add the same files and do a commit again:
 
 ```bash
+# what you did
+
 git add foo/models.py
 git commit
 
 # fails
+# do again
 
 git add foo/models.py  # do again
 git commit  # do again
@@ -51,9 +54,11 @@ git commit  # do again
 
 ### I've done the solution above, but git refuses to commit again.
 
-If that's the case, you've probably added a new dependency and isort configured itself and refuses to commit without its configuration file added again. If you do a `git status`, you should see a new changed file named `.isort.cfg`. So add it and commit again.
+If that's the case, you've probably added a new dependency and isort configured itself and refuses to commit without its configuration file added again. If you do a `git status`, you should see a new changed file named `pyproject.toml`. So add it and commit again.
 
 ```bash
+# what you did
+
 git add foo/models.py
 git commit
 
@@ -64,7 +69,7 @@ git commit
 
 # fails again
 
-git add foo/models.py .isort.cfg
+git add foo/models.py pyproject.toml
 git commit
 
 # runs successfully
