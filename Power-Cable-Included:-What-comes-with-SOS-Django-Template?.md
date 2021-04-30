@@ -5,6 +5,7 @@ SOS Django Template comes with widely used and useful 3rd-party dependencies and
 SOS Django Template comes with development dependencies shown below:
 
  - [Pytest Django](https://pytest-django.readthedocs.io/en/stable/): This project integrates Pytest with Django. Pytest is a widely used testing solution in Python community and comes with more useful features than standard and built-in solutions such as fixture, sessioning, parametrizing, raw assertion, human-readable output and stuff like these. 
+ - [Pytest Factoryboy](https://pytest-factoryboy.readthedocs.io/en/stable/): This project lets you create model instances in your test easily and as a pytest fixture. For instance, you've got a model named `Foo`, you can get an instance of it by using `foo` as a parameter or `foo_factory` fixture lets you create it in test quite easily.
  - [Pytest PUDB](https://github.com/wronglink/pytest-pudb): This is an integration of Pytest with PUDB. PUDB is a debugger to further investigate the memory.
  - [Black](https://black.readthedocs.io/en/stable/): Black is a great code formatter. It keeps your code in a readable format.
  - [isort](https://pycqa.github.io/isort/): isort is an import sorting solution to keep your imports in a clean order.
