@@ -89,6 +89,7 @@ def test_bar(core_user_factory):
         core_user_factory()
 
     # do some assertions
+```
 
 ### From 3rd-Party Packages
 
