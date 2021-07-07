@@ -81,6 +81,8 @@ poetry install --no-dev  # install only prod dependencies
 
 ### Pre-Commit
 
+ > Before you install precommit, remember to `git init`.
+
 [pre-commit](https://pre-commit.com/) checks for a couple of things before you commit to your repository, such as if the code you commit is properly formatted or if the imports are properly sorted etc.
 
 It is optional but a good practice to use pre-commit. To install it, do:
