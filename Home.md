@@ -2,7 +2,7 @@ Welcome to SOS Django Template documentation. This documentation will give you i
 
 # What is SOS Django Template?
 
-SOS Django Tempalate is a Django starter template that has opinionated and good solutions while starting your new Django project.
+SOS Django Template is a Django starter template that has opinionated and good solutions while starting your new Django project.
 
 Django is a batteries-included backend framework. While it comes with a good starting template, this boilerplate is not usually enough for developing your projects further. So, you will often find yourself installing 3rd party packages, configuring them and structuring your project according to these 3rd party solutions, which is a waste of time. Instead, SOS Django Template starts you from opinionated *but* sensible defaults.
 
