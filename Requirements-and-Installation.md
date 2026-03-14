@@ -12,8 +12,6 @@ In order to use SOS Django Template, you must have the dependencies below satisf
 
 This template is built under the environment below, so you better have same or similar environment in order to not fail on installing or in development phase:
 
- - **Ubuntu 20.04**: I personally use Ubuntu server to deploy my applications so Ubuntu is my choice.
-
 # Installation
 
 ## Setting Up Project
@@ -42,10 +40,16 @@ Change `<VERSION_NAME>` with the version you'd like to have. You can check out [
 
 ## Installing System Dependencies
 
-`cd` into project root and do:
+For Ubuntu:
 
 ```bash
-bash ubuntu20.requirements.bash
+bash ubuntu.requirements.bash
+```
+
+For Arch:
+
+```bash
+bash arch.requirements.bash
 ```
 
 ## Changing Project Information
@@ -67,7 +71,7 @@ Remember to change `DJANGO_SECRET_KEY` variable in `.env` file else it won't wor
 Inside project root, do:
 
 ```bash
-poetry shell  # creates a new poetry environment
+poetry env activate  # creates a new poetry environment
 poetry install  # install prod and dev dependencies
 ```
 
